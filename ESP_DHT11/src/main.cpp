@@ -22,7 +22,7 @@ void loop() {
 
   
   if (isnan(h) || isnan(t)) {
-    Serial.println("Lỗi: Không thể đọc từ cảm biến DHT11!");
+    Serial.println("loi !");
     return;
   }
 
